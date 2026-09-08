@@ -1,4 +1,4 @@
-<div>
+![alt](url)<div>
 <div>
 <h1>DLF Alameda: A Complete Buyer&rsquo;s Guide</h1>
 <h2>Introduction</h2>
